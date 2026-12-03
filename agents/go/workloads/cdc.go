@@ -10,9 +10,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/felipeg48/cockroachdb-go-library/crdbgo"
-	"github.com/felipeg48/cockroachdb-go-library/crdbgo/cdc"
-	"github.com/felipeg48/cockroachdb-go-library/crdbgo/pgxadapter"
+	"github.com/cockroachlabs/cockroachdb-go-library/crdbgo"
+	"github.com/cockroachlabs/cockroachdb-go-library/crdbgo/cdc"
+	"github.com/cockroachlabs/cockroachdb-go-library/crdbgo/pgxadapter"
 	"github.com/jackc/pgx/v5/pgxpool"
 )
 

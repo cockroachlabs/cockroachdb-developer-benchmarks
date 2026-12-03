@@ -4,7 +4,7 @@ go 1.26.3
 
 require (
 	github.com/HdrHistogram/hdrhistogram-go v1.4.0
-	github.com/felipeg48/cockroachdb-go-library v0.0.0
+	github.com/cockroachlabs/cockroachdb-go-library v0.2.4
 	github.com/google/uuid v1.6.0
 	github.com/gorilla/websocket v1.5.3
 	github.com/jackc/pgx/v5 v5.11.0
@@ -17,5 +17,3 @@ require (
 	golang.org/x/sync v0.24.0 // indirect
 	golang.org/x/text v0.43.0 // indirect
 )
-
-replace github.com/felipeg48/cockroachdb-go-library => /Users/felipeg/Progs/AI/cockroachdb-go-library
